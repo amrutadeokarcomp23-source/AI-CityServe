@@ -156,31 +156,3 @@ def get_sentiment(comment: str) -> str:
     # Map to your dashboard format
     return "Positive" if label == "POSITIVE" else "Negative"
 
-
-# def multilingual_predict(description: str):
-#     """
-#     Full multilingual pipeline:
-#     1. Detect language
-#     2. Translate to English
-#     3. Run ML models
-#     4. Return results + original language
-#     """
-
-#     # 1. Detect language
-#     lang = detect_language(description)
-
-#     # 2. Normalize Hinglish issues (optional safety layer)
-#     description_en = to_english(description)
-
-#     # 3. Run your existing models
-#     department = final_predict_department(description_en)
-#     priority = predict_priority_safe(description_en, department)
-#     sentiment = get_sentiment(description_en)
-
-#     # 4. Return everything + language
-#     return {
-#         "language": lang,
-#         "department": department,
-#         "priority": priority,
-#         "sentiment": sentiment
-#     }
